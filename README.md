@@ -7,7 +7,7 @@
 
 - 🔭 I’m currently working on [Micro-service](https://github.com/DalimAli/EshopMicroservice)
 
-- 🌱 I’m currently learning **Microservice, Yarp, Azure, Jenkins, Docker, K8S**
+- 🌱 I’m currently learning **LLM Engineering, Microservice, Yarp, Azure, Jenkins, Docker, K8S**
 
 - 🤝 I’m looking for help with **Azure**
 
